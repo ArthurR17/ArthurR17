@@ -9,8 +9,6 @@
   <div>
 <a href="https://github.com/ArthurR17">
 <img loading="lazy" height="150em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ArthurR17&layout=compact&langs_count=5&theme=dracula"/>
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=anuraghazra)](https://github.com/stats-organization/github-stats-extended)
-
 </div>
           
 
