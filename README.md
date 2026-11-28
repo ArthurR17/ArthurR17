@@ -9,7 +9,6 @@
   <div>
 <a href="https://github.com/ArthurR17">
 <img loading="lazy" height="150em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ArthurR17&layout=compact&langs_count=5&theme=dracula"/>
-<img loading="lazy" height="180em" src="https://github-stats-extended.vercel.app/api?username=ArthuR17&show_icons=true&theme=dracula&include_all_commits=false&count_private=true"/>
 </div>
           
 
